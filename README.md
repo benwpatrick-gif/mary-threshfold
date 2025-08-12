@@ -1,0 +1,1 @@
+Inline statement version. Edit STATEMENT in src/App.jsx. Deploy via GitHub to Vercel.
